@@ -32,7 +32,7 @@ app.include_router(vote.router)
 
 @app.get("/")
 async def read_root():
-    return {"message": "Welcome to my FastAPI application!"}
+    return {"message": "Welcome to my FastAPI demo application!"}
 
 @app.get("/health")
 def health_check(conn: Session = Depends(get_db)):
